@@ -1,0 +1,24 @@
+[Variables]
+Scale=0.9
+FontFace=Segoe UI
+TextColor=255,255,255,255
+Accent=100,200,255,255
+Shadow=0,0,0,220
+PopupColor=15,22,30,235
+BackgroundColor=0,0,0,1
+SyncMinutes=5
+AgendaWidth=400
+EventCount=4
+TimeFormat=12
+DateFormat=MDY
+Markers=1
+HighlightToday=1
+Popups=1
+MonthFontSize=12
+CalendarFontSize=12
+AgendaFontSize=12
+EventFontSize=10
+StatusFontSize=9
+PopupFontSize=10
+FontWeight=Normal
+TextShadow=Shadow

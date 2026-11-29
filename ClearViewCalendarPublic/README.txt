@@ -1,0 +1,2 @@
+ClearView Google Calendar v2.0 Public Preview 1
+Install Rainmeter, then use the .rmskin installer if available or extract this folder into Rainmeter Skins. Refresh all and load ClearView.ini and UpcomingEvents/UpcomingEvents.ini. Click the month heading and choose Manage Calendars. Keep the monthly skin loaded for synchronization. See @Resources/Help.html. Back up existing settings and calendar data before upgrading. Recurring events and some time zones are not fully supported. Private URLs and cached appointments are stored locally in plain text.
