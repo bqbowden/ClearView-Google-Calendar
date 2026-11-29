@@ -18,6 +18,12 @@ ClearView Google Calendar is a free, customizable Rainmeter skin that brings you
 - Integrated calendar management
 - Built-in settings and help documentation
 
+### System Requirements
+
+- Windows 10 or later
+- Rainmeter 4.5.28.3936 or later
+- Internet connection for calendar synchronization
+
 ## Download
 
 The first public preview is being prepared for release.
@@ -29,10 +35,22 @@ The first public preview is being prepared for release.
 1. Download and install [Rainmeter](https://www.rainmeter.net/).
 2. Download the ClearView .rmskin installer from the Releases page.
 3. Double-click the installer and follow the installation prompts.
-4. Click the calendar month heading to open the ClearView menu.
-5. Select Manage Calendars.
-6. Add your Google Calendar iCal addresses.
-7. Save and synchronize your calendars.
+4. The monthly calendar will load automatically.
+5. Click the month heading to open the ClearView menu.
+6. Select Manage Calendars.
+7. Add your Google Calendar iCal addresses.
+8. Save and synchronize your calendars.
+
+### Enable Upcoming Events
+
+1. Open Manage Rainmeter.
+2. Expand ClearViewCalendarPublic.
+3. Expand UpcomingEvents.
+4. Select UpcomingEvents.ini.
+5. Click Load.
+
+Both calendar displays can be positioned independently
+on your desktop.
 
 ## Using ClearView
 
