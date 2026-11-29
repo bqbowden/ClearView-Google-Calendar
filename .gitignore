@@ -1,0 +1,20 @@
+# ClearView private calendar configuration
+CalendarURL.txt
+Calendars.json
+
+# Downloaded calendar data
+Events.tsv
+LastSync.txt
+FeedCache/
+
+# Local user settings
+Settings.inc
+
+# Backup and temporary files
+*.bak
+*.tmp
+*.log
+
+# Windows system files
+Thumbs.db
+desktop.ini
